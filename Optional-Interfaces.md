@@ -1,3 +1,5 @@
+These interfaces are available when the Standalone Renderer is run in `development` mode. (Either with MOJO_MODE='development' or by starting the service with `morbo`.)
+
 ## Problem Editor Interface
 
 * point your browser at [`localhost:3000`](http://localhost:3000/)
