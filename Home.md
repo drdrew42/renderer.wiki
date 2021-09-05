@@ -1,1 +1,1 @@
-This application is a PG Renderer, derived from the [WeBWorK2 codebase](https://github.com/openwebwork/WeBWorK2), is released under the [GNU GPL v3.0 License](https://github.com/drdrew42/renderer/blob/master/LICENSE.md)
+This application is a PG Renderer, derived from the [WeBWorK2 codebase](https://github.com/openwebwork/WeBWorK2); and is released under the [GNU GPL v3.0 License](https://github.com/drdrew42/renderer/blob/master/LICENSE.md)
